@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fernbell Glade — Support &amp; Overview | Birchthimble Studio</title>
+  <meta name="description" content="Official support and overview for Fernbell Glade, a calm ad-free wooden toybox of 10 woodland mini-games for toddlers and preschoolers ages 2–5 by Birchthimble Studio (SHUNONNI LLC).">
+  <style>
+    :root {
+      --bg: #f8f3e8;
+      --surface: #fffdf8;
+      --surface-warm: #f2ead9;
+      --ink: #2f251c;
+      --ink-muted: #5d5044;
+      --fern: #3f6344;
+      --fern-soft: #e6efe5;
+      --acorn: #b6762e;
+      --acorn-soft: #f7ebda;
+      --border: #dfd3be;
+      --shadow: 0 8px 24px rgba(47, 37, 28, 0.06);
+      --radius: 18px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--fern);
+      text-decoration-thickness: 1.5px;
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      color: #2c4a30;
+    }
+
+    .topbar {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .topbar-inner {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--ink);
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 10px;
+      background: var(--fern-soft);
+      border: 1px solid #c9dec7;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    nav a {
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.94rem;
+      padding: 7px 14px;
+      border-radius: 999px;
+      color: var(--ink-muted);
+    }
+
+    nav a.active {
+      background: var(--fern-soft);
+      color: var(--fern);
+    }
+
+    nav a:hover:not(.active) {
+      background: var(--surface-warm);
+      color: var(--ink);
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+
+    .hero {
+      background: linear-gradient(145deg, #fffdf8 0%, #f3ebd9 100%);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 36px 32px;
+      box-shadow: var(--shadow);
+      margin-bottom: 28px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      background: var(--fern-soft);
+      color: var(--fern);
+      font-weight: 700;
+      font-size: 0.82rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.9rem, 4vw, 2.55rem);
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+    }
+
+    .hero p.lead {
+      margin: 0 0 22px;
+      font-size: 1.08rem;
+      color: var(--ink-muted);
+      max-width: 68ch;
+    }
+
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .badge {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 13px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    section.card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 28px;
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      font-size: 1.42rem;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+    }
+
+    h3 {
+      margin: 20px 0 10px;
+      font-size: 1.06rem;
+      color: var(--fern);
+    }
+
+    .game-group-label {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 4px 10px;
+      border-radius: 8px;
+      margin: 18px 0 12px;
+    }
+
+    .label-free {
+      background: var(--fern-soft);
+      color: var(--fern);
+    }
+
+    .label-unlock {
+      background: var(--acorn-soft);
+      color: #8f5719;
+    }
+
+    .games-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+    }
+
+    .game-item {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 15px 16px;
+    }
+
+    .game-item strong {
+      display: block;
+      font-size: 0.99rem;
+      margin-bottom: 4px;
+      color: var(--ink);
+    }
+
+    .game-item p {
+      margin: 0;
+      font-size: 0.91rem;
+      color: var(--ink-muted);
+    }
+
+    .faq-item {
+      padding: 16px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .faq-item:first-of-type {
+      border-top: none;
+      padding-top: 4px;
+    }
+
+    .faq-item h3 {
+      margin: 0 0 6px;
+      color: var(--ink);
+      font-size: 1.04rem;
+    }
+
+    .faq-item p {
+      margin: 0;
+      color: var(--ink-muted);
+      font-size: 0.96rem;
+    }
+
+    .support-box {
+      background: var(--surface-warm);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      margin-top: 14px;
+    }
+
+    .support-box p {
+      margin: 0 0 12px;
+    }
+
+    .support-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    .button-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.94rem;
+      text-decoration: none;
+    }
+
+    .btn-primary {
+      background: var(--fern);
+      color: #fffdf8;
+    }
+
+    .btn-primary:hover {
+      background: #2f4d33;
+      color: #fffdf8;
+    }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover {
+      background: var(--bg);
+      color: var(--ink);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--ink-muted);
+      font-size: 0.88rem;
+      padding: 20px 12px 0;
+    }
+
+    footer a {
+      color: var(--ink-muted);
+    }
+
+    @media (max-width: 600px) {
+      .hero,
+      section.card {
+        padding: 22px 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#3f6344" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path>
+            <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path>
+          </svg>
+        </span>
+        <span>Fernbell Glade</span>
+      </a>
+      <nav aria-label="Primary">
+        <a href="./" class="active">Support &amp; Overview</a>
+        <a href="./privacy.html">Privacy Policy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="eyebrow">Birchthimble Studio &middot; SHUNONNI LLC</span>
+      <h1>Fernbell Glade — Support &amp; Overview</h1>
+      <p class="lead">
+        A calm, ad-free wooden and clay toybox crafted for toddlers and preschoolers ages 2–5 on iPhone and iPad. Built for full-screen landscape play with warm acoustic sounds, zero timers, zero scores, and zero fail states.
+      </p>
+      <div class="badges">
+        <span class="badge">Ages 2–5 &middot; Made for Kids</span>
+        <span class="badge">100% Offline Play</span>
+        <span class="badge">Zero Ads &amp; Zero Tracking</span>
+        <span class="badge">One-Time Family Sharing Unlock</span>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="games-heading">
+      <h2 id="games-heading">All 10 Calm Woodland Mini-Games</h2>
+      <p>
+        <em>Fernbell Glade</em> launches directly into the landscape Glade Hub with four complete mini-games ready to play for free right away. Parents can unlock six additional activities with a single optional <strong>$1.99 USD &ldquo;Unlock Everything&rdquo;</strong> non-consumable in-app purchase.
+      </p>
+
+      <span class="game-group-label label-free">Included Free (4 Mini-Games)</span>
+      <div class="games-grid">
+        <div class="game-item">
+          <strong>1. Acorn &amp; Stone Sorter</strong>
+          <p>Sort tactile wooden shapes and woodland treasures into matching carved trays.</p>
+        </div>
+        <div class="game-item">
+          <strong>2. Cobble&rsquo;s Raindrop Pond</strong>
+          <p>Tap gentle lily pads to uncover matching pond pairs with soft raindrop chimes.</p>
+        </div>
+        <div class="game-item">
+          <strong>3. Pecan&rsquo;s Berry Picnic</strong>
+          <p>Gather sweet forest berries and stir cozy picnic recipes together with Pecan.</p>
+        </div>
+        <div class="game-item">
+          <strong>4. Meadow Trail</strong>
+          <p>Guide baby woodland critters along calm, winding meadow paths home.</p>
+        </div>
+      </div>
+
+      <span class="game-group-label label-unlock">Unlock Everything &mdash; $1.99 One-Time (6 Extra Mini-Games)</span>
+      <div class="games-grid">
+        <div class="game-item">
+          <strong>5. Caper&rsquo;s Fishing Brook</strong>
+          <p>Dip a gentle magnetic line into a sparkling woodland stream to catch painted wooden fish.</p>
+        </div>
+        <div class="game-item">
+          <strong>6. Goodnight Bedtime</strong>
+          <p>Help Pecan wind down with cozy bedtime steps, warm bubbles, and a glowing star lamp.</p>
+        </div>
+        <div class="game-item">
+          <strong>7. Truffle&rsquo;s Acorn Seesaw</strong>
+          <p>Explore gentle cause-and-effect by balancing wooden acorns and apples on a beechwood seesaw.</p>
+        </div>
+        <div class="game-item">
+          <strong>8. Pippin&rsquo;s Pattern Bridge</strong>
+          <p>Complete colorful stepping-stone patterns across a quiet woodland brook.</p>
+        </div>
+        <div class="game-item">
+          <strong>9. Willow&rsquo;s Beechwood Stacker</strong>
+          <p>Slide smooth hand-turned wooden rings onto a sturdy beechwood peg by size.</p>
+        </div>
+        <div class="game-item">
+          <strong>10. Fern&rsquo;s Woodland Picture Puzzle</strong>
+          <p>Snap chunky wooden picture tiles into place to reveal friendly forest animals.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">Parent FAQ</h2>
+
+      <div class="faq-item">
+        <h3>How does the Parental Gate work?</h3>
+        <p>
+          To keep children safely inside play and meet Apple Kids Category guidelines, all commerce and settings screens are placed behind an adult arithmetic <strong>Parental Gate</strong>. Tapping any padlocked game or the top-right wooden gear (<strong>Parents</strong>) button displays a randomized spelled-out math prompt (such as &ldquo;What is twelve plus seven?&rdquo;) answered on a 0–9 numeric keypad. Children can return directly to the Glade Hub anytime using the large <strong>Back to Play</strong> button.
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <h3>How do I restore my &ldquo;Unlock Everything&rdquo; purchase on another iPhone or iPad?</h3>
+        <p>
+          Make sure your device is signed in to the same Apple Account used for the original purchase (or a member account in your Apple Family Sharing group). Open <em>Fernbell Glade</em>, tap the top-right wooden gear (<strong>Parents</strong>) button or any locked mini-game, solve the Parental Gate prompt, and tap <strong>Restore Purchases</strong>. All 10 mini-games unlock immediately at no additional charge.
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Does &ldquo;Unlock Everything&rdquo; include Apple Family Sharing?</h3>
+        <p>
+          Yes. The one-time <strong>$1.99 USD &ldquo;Unlock Everything&rdquo;</strong> non-consumable purchase supports <strong>Apple Family Sharing</strong>, so everyone in your family group can unlock all 10 mini-games on their iPhone and iPad devices. There are no subscriptions, consumables, or recurring charges.
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Does Fernbell Glade collect any data or require Wi-Fi?</h3>
+        <p>
+          No. <em>Fernbell Glade</em> collects <strong>zero personal data</strong>, includes zero third-party SDKs, ads, or analytics, and plays 100% offline. An internet connection is only needed when downloading the app or making/restoring an in-app purchase through Apple&rsquo;s App Store. Read our full <a href="./privacy.html">Privacy Policy</a> for details.
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <h3>What devices and iOS versions are supported?</h3>
+        <p>
+          <em>Fernbell Glade</em> is a universal app for iPhone and iPad running <strong>iOS 18.0 / iPadOS 18.0 or later</strong>, designed specifically for comfortable full-screen landscape play.
+        </p>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Support &amp; Contact</h2>
+      <p>
+        Need help with <em>Fernbell Glade</em>, restoring a purchase, or sharing feedback with Birchthimble Studio (SHUNONNI LLC)? We are happy to help.
+      </p>
+      <div class="support-box">
+        <p>
+          <strong>Direct Support via GitHub Issues:</strong> Open a support ticket on our public support tracker and include your device model (iPhone/iPad), iOS/iPadOS version, and a short description of your question. Please do not include personal information about your child.
+        </p>
+        <p>
+          <strong>App Store Billing &amp; Refunds:</strong> Because all purchases are processed exclusively by Apple through StoreKit 2 and Birchthimble Studio never receives payment or account details, billing inquiries and refund requests are handled directly by Apple at <a href="https://reportaproblem.apple.com" rel="noopener noreferrer">reportaproblem.apple.com</a>.
+        </p>
+        <div class="button-row">
+          <a class="btn btn-primary" href="https://github.com/guybrushthre/fernbell-glade-site/issues" rel="noopener noreferrer">Open a Support Request</a>
+          <a class="btn btn-secondary" href="./privacy.html">Read Privacy Policy</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>
+        &copy; 2026 Birchthimble Studio (SHUNONNI LLC) &middot; Fernbell Glade for iOS &amp; iPadOS &middot;
+        <a href="./privacy.html">Privacy Policy</a>
+      </p>
+    </footer>
+  </main>
+</body>
+</html>
